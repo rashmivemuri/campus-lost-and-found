@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOUND. | Campus Lost &amp; Found</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-layout">
+                    <div class="hero-content">
+                        <h1>Lost Something?</h1>
+                        <h2>Campus Lost and Found Portal</h2>
+                        <form class="hero-search" action="browse.html" method="GET">
+                            <input type="search" name="q" placeholder="Search for headphones, keys, wallets..." aria-label="Search for an item">
+                            <button type="submit">Search</button>
+                        </form>
+                        <div class="hero-actions">
+                            <a href="report.html?type=lost" class="action-primary">Lost Something</a>
+                            <a href="report.html?type=found" class="action-secondary">Found Something</a>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <img src="assets/hero-items.jpeg" alt="Everyday belongings such as headphones, keys and a wallet">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECENTLY REPORTED ITEMS -->
+        <section class="recent-items">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">THE LATEST UPDATES</p>
+                        <h2><b>Recently Reported</b></h2>
+                        <p>Things looking for their way home.</p>
+                    </div>
+                    <a href="browse.html">View all →</a>
+                </div>
+                <div class="filter-chips" id="recentTabs">
+                    <button type="button" class="chip active" data-type="">All items</button>
+                    <button type="button" class="chip" data-type="LOST">Lost items</button>
+                    <button type="button" class="chip" data-type="FOUND">Found items</button>
+                </div>
+                <div class="items-grid" id="recentItems">
+                    <p class="muted">Loading recent items…</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="how-it-works">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">A SIMPLE PROCESS</p>
+                        <h2><b>How It Works</b></h2>
+                        <p>From report to reunion, without sharing private contact details.</p>
+                    </div>
+                </div>
+                <div class="steps-grid">
+                    <article class="step-card">
+                        <span class="step-number">01</span>
+                        <h3>Report the item</h3>
+                        <p>Describe what you lost or found, where it happened and add a photo if you have one.</p>
+                    </article>
+                    <article class="step-card">
+                        <span class="step-number">02</span>
+                        <h3>Browse and claim</h3>
+                        <p>Search by keyword, category, location or date. Send a claim with identifying details.</p>
+                    </article>
+                    <article class="step-card">
+                        <span class="step-number">03</span>
+                        <h3>Review and reconnect</h3>
+                        <p>The listing owner approves or rejects the claim. Once approved, both users can arrange a safe return.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/home.js"></script>
+</body>
+
+</html>

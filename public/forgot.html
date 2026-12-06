@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot password | FOUND.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="form-section">
+            <div class="container auth-wrapper">
+                <div class="form-card">
+                    <p class="eyebrow">ACCOUNT HELP</p>
+                    <h2>Forgot your password?</h2>
+                    <p class="muted tiny" style="margin-top:8px;">Enter your registered email to prepare a reset request.</p>
+                    <div id="forgotMessage" class="alert hidden"></div>
+                    <form id="forgotForm" class="form-grid" style="margin-top:24px;">
+                        <div class="field full">
+                            <label for="email">Registered email address</label>
+                            <input type="email" id="email" name="email" placeholder="you@campus.edu" required autocomplete="email">
+                        </div>
+                        <div class="field full form-actions" style="margin-top:4px;">
+                            <button type="submit" class="btn btn-primary">Show reset instructions</button>
+                            <a href="login.html" class="btn btn-light">Back to login</a>
+                        </div>
+                    </form>
+                    <p class="auth-switch">Demo accounts: <b>demo@found.local</b> and <b>finder@found.local</b> use <b>CampusDemo2026!</b></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/forgot.js"></script>
+</body>
+
+</html>

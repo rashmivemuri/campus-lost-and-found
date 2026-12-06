@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Items | FOUND.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="eyebrow">THE CAMPUS COLLECTION</p>
+                <h1>Browse Items</h1>
+                <p>Every lost and found report in one place. Narrow it down with filters and sort by date.</p>
+            </div>
+        </section>
+
+        <section class="browse-section">
+            <div class="container browse-layout">
+                <aside class="filter-card">
+                    <h3>Refine search</h3>
+                    <form id="filterForm">
+                        <div class="filter-group">
+                            <label for="q">Keyword</label>
+                            <input type="search" id="q" name="q" placeholder="e.g. headphones, keys">
+                        </div>
+                        <div class="filter-group">
+                            <label for="category">Category</label>
+                            <select id="category" name="category">
+                                <option value="">All categories</option>
+                                <option>Electronics</option>
+                                <option>Books</option>
+                                <option>Keys</option>
+                                <option>Clothing</option>
+                                <option>Bags</option>
+                                <option>Accessories</option>
+                                <option>Documents</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="location">Location</label>
+                            <select id="location" name="location">
+                                <option value="">All locations</option>
+                                <option>Library</option>
+                                <option>Academic Block</option>
+                                <option>Canteen</option>
+                                <option>Hostel</option>
+                                <option>Sports Ground</option>
+                                <option>Lecture Hall</option>
+                                <option>Parking Area</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="type">Listing type</label>
+                            <select id="type" name="type">
+                                <option value="">Lost and found</option>
+                                <option value="LOST">Lost items</option>
+                                <option value="FOUND">Found items</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-dark" style="width:100%;">Apply filters</button>
+                    </form>
+                    <button type="button" class="btn btn-light btn-small" id="clearFilters" style="width:100%;margin-top:10px;">Clear filters</button>
+                </aside>
+
+                <div>
+                    <div class="toolbar">
+                        <p id="resultCount">Loading items…</p>
+                        <div class="toolbar-actions">
+                            <label for="sortSelect" class="tiny muted">Date sorting</label>
+                            <select id="sortSelect" class="btn btn-light btn-small" style="padding:8px 10px;">
+                                <option value="newest">Newest first</option>
+                                <option value="oldest">Oldest first</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="items-grid" id="browseGrid"></div>
+
+                    <div class="toolbar" id="paginationBar" style="margin-top:28px;">
+                        <button type="button" class="btn btn-light btn-small" id="prevPage">← Previous</button>
+                        <span class="muted tiny" id="pageLabel"></span>
+                        <button type="button" class="btn btn-light btn-small" id="nextPage">Next →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/browse.js"></script>
+</body>
+
+</html>

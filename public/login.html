@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | FOUND.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="form-section">
+            <div class="container auth-wrapper">
+                <div class="form-card">
+                    <p class="eyebrow">WELCOME BACK</p>
+                    <h2>Login to FOUND.</h2>
+                    <p class="muted tiny" style="margin-top:8px;">Manage your reports and claims in one place.</p>
+                    <div id="authMessage" class="alert hidden"></div>
+                    <form id="loginForm" class="form-grid" style="margin-top:24px;">
+                        <div class="field full">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="email" placeholder="you@campus.edu" required autocomplete="email">
+                        </div>
+                        <div class="field full">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Your password" required autocomplete="current-password">
+                        </div>
+                        <div class="field full" style="text-align:right;">
+                            <a class="tiny" href="forgot.html">Forgot password?</a>
+                        </div>
+                        <div class="field full form-actions" style="margin-top:4px;">
+                            <button type="submit" class="btn btn-primary" id="submitButton">Login</button>
+                            <a href="index.html" class="btn btn-light">Back to home</a>
+                        </div>
+                    </form>
+                    <p class="auth-switch">New to FOUND.? <a href="register.html">Create an account</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/login.js"></script>
+</body>
+
+</html>

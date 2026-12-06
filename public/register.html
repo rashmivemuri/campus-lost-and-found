@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | FOUND.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="form-section">
+            <div class="container auth-wrapper">
+                <div class="form-card">
+                    <p class="eyebrow">JOIN THE PORTAL</p>
+                    <h2>Create your account</h2>
+                    <p class="muted tiny" style="margin-top:8px;">Report items and send claims without exposing your contact details.</p>
+                    <div id="authMessage" class="alert hidden"></div>
+                    <form id="registerForm" class="form-grid" style="margin-top:24px;">
+                        <div class="field full">
+                            <label for="name">Full name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+                        </div>
+                        <div class="field full">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="email" placeholder="you@campus.edu" required autocomplete="email">
+                        </div>
+                        <div class="field full">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="At least 8 characters" required autocomplete="new-password">
+                        </div>
+                        <div class="field full">
+                            <label for="confirmPassword">Confirm password</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Repeat your password" required autocomplete="new-password">
+                        </div>
+                        <div class="field full form-actions" style="margin-top:4px;">
+                            <button type="submit" class="btn btn-primary" id="submitButton">Create account</button>
+                            <a href="login.html" class="btn btn-light">Already registered?</a>
+                        </div>
+                    </form>
+                    <p class="auth-switch">Accounts are always created as regular users. Admins are configured separately.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/register.js"></script>
+</body>
+
+</html>

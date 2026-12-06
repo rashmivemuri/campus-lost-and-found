@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard | FOUND.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="eyebrow">YOUR SPACE</p>
+                <h1>My Dashboard</h1>
+                <p>Your reports, your claims and the claims waiting for your review — all in one place.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="container">
+                <div id="dashboardMessage" class="alert hidden"></div>
+                <div class="tabs" id="tabs">
+                    <button type="button" class="tab active" data-tab="lost">My lost items <span id="lostCount"></span></button>
+                    <button type="button" class="tab" data-tab="found">My found items <span id="foundCount"></span></button>
+                    <button type="button" class="tab" data-tab="submitted">Submitted claims <span id="submittedCount"></span></button>
+                    <button type="button" class="tab" data-tab="received">Claims received <span id="receivedCount"></span></button>
+                </div>
+                <div id="dashboardRoot">
+                    <p class="muted">Loading your dashboard…</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/dashboard.js"></script>
+</body>
+
+</html>

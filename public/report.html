@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Item | FOUND.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="eyebrow">TELL THE STORY</p>
+                <h1 id="pageTitle">Report an Item</h1>
+                <p id="pageDescription">Share a few details so the right person can find their way back to it.</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="container form-layout">
+                <div class="form-card">
+                    <h2 id="formHeading">Item details</h2>
+                    <p class="muted tiny">Fields marked * are required.</p>
+                    <div id="formMessage" class="alert hidden"></div>
+
+                    <form id="reportForm" class="form-grid">
+                        <div class="field full">
+                            <label for="type">Listing type *</label>
+                            <select id="type" name="type" required>
+                                <option value="LOST">I lost an item</option>
+                                <option value="FOUND">I found an item</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="title">Item name *</label>
+                            <input type="text" id="title" name="title" placeholder="e.g. Wireless earbuds" maxlength="100" required>
+                        </div>
+                        <div class="field">
+                            <label for="category">Category *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Choose a category</option>
+                                <option>Electronics</option>
+                                <option>Books</option>
+                                <option>Keys</option>
+                                <option>Clothing</option>
+                                <option>Bags</option>
+                                <option>Accessories</option>
+                                <option>Documents</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="location">Location *</label>
+                            <select id="location" name="location" required>
+                                <option value="">Choose a location</option>
+                                <option>Library</option>
+                                <option>Academic Block</option>
+                                <option>Canteen</option>
+                                <option>Hostel</option>
+                                <option>Sports Ground</option>
+                                <option>Lecture Hall</option>
+                                <option>Parking Area</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="date">Date lost or found *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="field full">
+                            <label for="description">Description *</label>
+                            <textarea id="description" name="description" placeholder="Colour, brand, distinguishing marks, where exactly it was..." maxlength="2000" required></textarea>
+                        </div>
+                        <div class="field full">
+                            <label for="image">Image (optional)</label>
+                            <input type="file" id="image" name="image" accept="image/jpeg,image/png,image/webp,image/gif" capture="environment">
+                            <p class="hint">JPG, PNG, WEBP or GIF up to 5 MB. On a phone this opens the camera; leave empty to keep the current image.</p>
+                        </div>
+                        <div class="field full form-actions" style="margin-top:4px;">
+                            <button type="submit" class="btn btn-primary" id="submitButton">Publish report</button>
+                            <a href="dashboard.html" class="btn btn-light">Cancel</a>
+                        </div>
+                    </form>
+                </div>
+
+                <aside class="form-aside">
+                    <h3>Good reports get found</h3>
+                    <ul>
+                        <li>Use a clear item name instead of a vague description.</li>
+                        <li>Include colour, brand and any identifying marks.</li>
+                        <li>Choose the campus location where it was lost or found.</li>
+                        <li>Never post phone numbers or personal addresses — claims keep contact private.</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/report.js"></script>
+</body>
+
+</html>
